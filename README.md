@@ -42,3 +42,5 @@
 新用户进入房间 	-> 是否有主共享人 -> 有主共享人 -> 新用户收到onUserPublishScreen -> 设置ifHasMainSharer为true -> setLocalRenderView
 
 ​                 				-> 无主共享人  
+
+
